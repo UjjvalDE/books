@@ -1,0 +1,469 @@
+<%- include('partials/header', { pageTitle: pageTitle, user: user }) %>
+
+  <div class="home-container">
+    <div class="home-wrapper">
+      <div class="home-header">
+        <h1>Welcome to Book Swap</h1>
+        <p>Discover and swap books with fellow readers</p>
+      </div>
+
+      <div class="search-section">
+        <div class="search-card">
+          <div class="search-grid">
+            <div class="search-input">
+              <i class="fas fa-search"></i>
+              <input type="text" id="searchInput" placeholder="Search by name or author"
+                aria-label="Search books by name or author">
+            </div>
+            <div class="filter-group">
+              <select id="typeFilter" class="form-select" aria-label="Filter by book type">
+                <option value="">All Types</option>
+                <option value="fiction">Fiction</option>
+                <option value="mystery">Mystery</option>
+                <option value="sci-fi">Sci-Fi</option>
+                <option value="fantasy">Fantasy</option>
+                <option value="non-fiction">Non-Fiction</option>
+                <option value="biography">Biography</option>
+                <option value="romance">Romance</option>
+                <option value="thriller">Thriller</option>
+                <option value="horror">Horror</option>
+                <option value="poetry">Poetry</option>
+                <option value="history">History</option>
+                <option value="science">Science</option>
+              </select>
+              <select id="priceFilter" class="form-select" aria-label="Filter by price">
+                <option value="">All Prices</option>
+                <option value="0-0">Free Books</option>
+                <option value="0-5">€0 - €5</option>
+                <option value="5-10">€5 - €10</option>
+                <option value="10-15">€10 - €15</option>
+                <option value="15+">€15+</option>
+              </select>
+            </div>
+            <button id="applyFilters" class="btn btn-filter" aria-label="Apply search filters">
+              <i class="fas fa-filter"></i>
+              <span>Apply Filters</span>
+            </button>
+            <button id="clearFilters" class="btn btn-clear" aria-label="Clear all filters">
+              <i class="fas fa-times"></i>
+              <span>Clear Filters</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="myBooksError" class="alert alert-danger" style="display: none;"></div>
+     
+      <div class="books-grid" id="myBooksContainer">
+        <!-- Books will be dynamically populated here -->
+      </div>
+    </div>
+  </div>
+
+  <style>
+    :root {
+      --primary: #EED47E;
+      --secondary: #2C3E50;
+      --accent: #34495E;
+      --light: #F8F9FA;
+      --dark: #1A1A1A;
+      --white: #FFFFFF;
+      --text: #2C3E50;
+      --gradient: linear-gradient(135deg, #EED47E, #F4E5A3);
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      --filter-btn: #1B263B;
+      /* Deep navy for the button */
+      --filter-btn-hover: #2A3B5A;
+      /* Slightly lighter navy for hover */
+    }
+
+    .home-container {
+      min-height: 100vh;
+      padding: 4rem 2rem;
+      background: var(--light);
+    }
+
+    .home-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .home-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .home-header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--secondary);
+      margin-bottom: 0.5rem;
+      background: linear-gradient(45deg, var(--secondary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .home-header p {
+      color: var(--accent);
+      font-size: 1.1rem;
+      opacity: 0.8;
+    }
+
+    .search-section {
+      margin-bottom: 3rem;
+      position: relative;
+      z-index: 100;
+    }
+
+    .search-card {
+      background: var(--white);
+      border-radius: 30px;
+      padding: 2rem;
+      box-shadow: var(--card-shadow);
+    }
+
+    .search-grid {
+      display: grid;
+      grid-template-columns: 1fr auto auto auto;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .search-input {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input i {
+      position: absolute;
+      left: 1rem;
+      color: var(--accent);
+      opacity: 0.5;
+    }
+
+    .search-input input {
+      width: 100%;
+      padding: 0.75rem 1rem 0.75rem 3rem;
+      border: 2px solid var(--light);
+      border-radius: 15px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .search-input input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(238, 212, 126, 0.2);
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 1rem;
+      position: relative;
+      z-index: 101;
+    }
+
+    .form-select {
+      padding: 0.75rem 2.5rem 0.75rem 1rem;
+      border: 2px solid var(--light);
+      border-radius: 15px;
+      font-size: 1rem;
+      color: var(--accent);
+      background-color: var(--white);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      background-size: 1em;
+      min-width: 150px;
+    }
+
+    .form-select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(238, 212, 126, 0.2);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 15px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-filter {
+      background: var(--filter-btn);
+      color: var(--white);
+      box-shadow: 0 4px 15px rgba(27, 38, 59, 0.2);
+    }
+
+    .btn-filter:hover {
+      background: var(--filter-btn-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(27, 38, 59, 0.3);
+      color: var(--primary);
+    }
+
+    .btn-filter i {
+      transition: transform 0.3s ease;
+    }
+
+    .btn-filter:hover i {
+      transform: rotate(360deg);
+    }
+
+    .btn-clear {
+      background: #e2e8f0;
+      color: var(--secondary);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-clear:hover {
+      background: #cbd5e0;
+      transform: translateY(-2px);
+      color: var(--accent);
+    }
+
+    .btn-clear i {
+      transition: transform 0.3s ease;
+    }
+
+    .btn-clear:hover i {
+      transform: scale(1.2);
+    }
+
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .book-card {
+      background: var(--white);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: all 0.3s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .book-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--card-shadow);
+    }
+
+    .book-image {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .book-card:hover .book-image {
+      transform: scale(1.05);
+    }
+
+    .book-info {
+      padding: 1rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .book-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 0.5rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .book-details {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .book-tag {
+      font-size: 0.9rem;
+      color: var(--accent);
+      background: var(--light);
+      padding: 0.25rem 0.5rem;
+      border-radius: 10px;
+    }
+
+    .book-price {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .alert-danger {
+      background-color: #fff5f5;
+      border: 1px solid #feb2b2;
+      color: #c53030;
+      padding: 1rem;
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+    }
+
+    .no-books-message {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 2rem;
+      color: var(--accent);
+    }
+
+    .no-books-message i {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .no-books-message p {
+      font-size: 1.1rem;
+      margin: 0;
+    }
+
+    @media (max-width: 992px) {
+      .search-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-group {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .form-select {
+        width: 100%;
+      }
+
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .home-container {
+        padding: 2rem 1rem;
+      }
+
+      .home-header h1 {
+        font-size: 2rem;
+      }
+
+      .home-header p {
+        font-size: 1rem;
+      }
+
+      .search-card {
+        padding: 1.5rem;
+      }
+
+      .book-card {
+        border-radius: 15px;
+      }
+
+      .book-image {
+        height: 250px;
+      }
+
+      .book-title {
+        font-size: 1rem;
+      }
+
+      .book-tag,
+      .book-price {
+        font-size: 0.85rem;
+      }
+      /* Recommendation Section Wrapper */
+.recommendation-section {
+    background-color: #f1f3f5; /* Slightly darker to differentiate from the main grid */
+    padding: 30px 20px;
+    border-radius: 20px;
+    margin: 20px 0 40px 0;
+}
+
+.recommendation-header h2 {
+    color: #2C3E50;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+/* The Horizontal Scroll Container */
+.recommendation-scroll {
+    display: flex;
+    flex-direction: row; /* Force items into a row */
+    flex-wrap: nowrap;   /* Strictly prevent wrapping to a second line */
+    gap: 20px;
+    overflow-x: auto;    /* Enable horizontal scroll */
+    overflow-y: hidden;  /* Hide vertical overflow */
+    padding: 15px 5px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch; /* Smooth momentum scroll for mobile */
+}
+
+/* Force Recommendation cards to match the "Available Books" Grid card size */
+.recommendation-scroll .book-card {
+    flex: 0 0 220px;    /* Don't grow, don't shrink, stay 220px wide */
+    width: 220px;
+    margin-bottom: 0;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* FIX: Ensure the image inside the recommendation card doesn't stretch vertically */
+.recommendation-scroll .book-card .book-image {
+    width: 100%;
+    height: 280px;      /* Fixed height matching your main grid appearance */
+    object-fit: cover;  /* Crop image to fit without stretching */
+}
+
+/* Custom Scrollbar Styling */
+.recommendation-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.recommendation-scroll::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.05);
+    border-radius: 10px;
+}
+
+.recommendation-scroll::-webkit-scrollbar-thumb {
+    background: #EED47E; /* Matches your primary theme color */
+    border-radius: 10px;
+}
+
+.recommendation-scroll::-webkit-scrollbar-thumb:hover {
+    background: #d4ba6a;
+}
+    }
+  </style>
+
+  <script src="/js/home.js"></script>
+  <%- include('partials/footer') %>

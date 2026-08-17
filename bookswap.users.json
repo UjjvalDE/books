@@ -1,0 +1,81 @@
+[{
+  "_id": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "email": "ujjvalvaghasiya274@gmail.com",
+  "password": "e10adc3949ba59abbe56e057f20f883e",
+  "name": "ujjvalvaghasiya",
+  "email_verify": true,
+  "deleted": false,
+  "temp": false,
+  "created_at": {
+    "$date": "2025-03-15T20:23:56.653Z"
+  },
+  "country_code": "+49",
+  "number": "15566074974",
+  "address": "Bornimer Straße, Berlin, Germany",
+  "postcode": 10711,
+  "interestedBooks": [],
+  "profile_img": "cat",
+  "updated_at": {
+    "$date": "2025-03-15T20:23:56.659Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67d5e2e32ec2320408bf973e"
+  },
+  "email": "ujjvalvaghasiya8@gmail.com",
+  "password": "e10adc3949ba59abbe56e057f20f883e",
+  "name": "ujjvalvaghasiya",
+  "email_verify": true,
+  "deleted": false,
+  "temp": false,
+  "created_at": {
+    "$date": "2025-03-15T20:28:19.547Z"
+  },
+  "country_code": "+49",
+  "number": "15566074974",
+  "address": "Bornimer Straße, Berlin, Germany",
+  "postcode": 10711,
+  "interestedBooks": [
+    "Sci-Fi",
+    "Fantasy",
+    "Non-Fiction",
+    "Science"
+  ],
+  "profile_img": "lion",
+  "updated_at": {
+    "$date": "2025-03-15T20:28:19.564Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a52088d76a012a81fb11d3f"
+  },
+  "email": "ujjvalvaghasiya01@gmail.com",
+  "password": "e10adc3949ba59abbe56e057f20f883e",
+  "name": "Ujjvalkumar Vaghasiya",
+  "email_verify": true,
+  "deleted": false,
+  "temp": false,
+  "created_at": {
+    "$date": "2026-07-11T09:10:37.280Z"
+  },
+  "country_code": "+49",
+  "number": "15566074974",
+  "address": "Guineastraße 38, berlin, Germany",
+  "postcode": 13351,
+  "interestedBooks": [
+    "Sci-Fi",
+    "Fantasy",
+    "Non-Fiction"
+  ],
+  "profile_img": "cat",
+  "updated_at": {
+    "$date": "2026-07-11T09:10:37.283Z"
+  },
+  "__v": 0
+}]

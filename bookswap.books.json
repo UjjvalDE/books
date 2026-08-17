@@ -1,0 +1,252 @@
+[{
+  "_id": {
+    "$oid": "6a4c086f64363f69a3c29ca7"
+  },
+  "bookName": "Rich Dad Poor Dad",
+  "coverImage": "https://books.google.com/books/content?id=v8NTA2mHL5kC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+  "description": "Personal finance author and lecturer Robert T. Kiyosaki developed his unique economic perspective from two very different influences - his two fathers. This text lays out Kiyosaki's philosophy and his relationship with money.",
+  "price": 10,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "non-fiction",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c088864363f69a3c29cad"
+  },
+  "bookName": "Die Bhagavad Gita",
+  "coverImage": "https://books.google.com/books/content?id=h_fw5ASLNeEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "Die bedeutendste Quelle indischer Spiritualität Die Bhagavadgita gilt als das grundlegende mystischspirituelle Werk der Inder. Entstanden vor Tausenden von Jahren, diskutiert und kommentiert die Gita grundlegende Seinsfragen wie Liebe, Freundschaft, Tod, Sinn und Ziel des Lebens und den Zyklus der Wiedergeburten. Easwaran schafft den Zugang zu diesem Werk von seiner historischen Bedingtheit her, aber er erschließt auch die universelle Gültigkeit und Zeitlosigkeit seiner Lehren.",
+  "price": 100,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "history",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c08c364363f69a3c29cb3"
+  },
+  "bookName": "Modern Software Review: Techniques and Technologies",
+  "coverImage": "https://books.google.com/books/content?id=JWO9AQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "\"This book provides an understanding of the critical factors affecting software review performance and to provide practical guidelines for software reviews\"--Provided by publisher.",
+  "price": 10,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "non-fiction",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c08e064363f69a3c29cb9"
+  },
+  "bookName": "Rapid - Apache Mahout Clustering designs",
+  "coverImage": "https://books.google.com/books/content?id=efh_CwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "Key Features Book DescriptionAs more and more organizations are discovering the use of big data analytics, interest in platforms that provide storage, computation, and analytic capabilities has increased. Apache Mahout caters to this need and paves the way for the implementation of complex algorithms in the field of machine learning to better analyse your data and get useful insights into it. Starting with the introduction of clustering algorithms, this book provides an insight into Apache Mahout and different algorithms it uses for clustering data. It provides a general introduction of the algorithms, such as K-Means, Fuzzy K-Means, StreamingKMeans, and how to use Mahout to cluster your data using a particular algorithm. You will study the different types of clustering and learn how to use Apache Mahout with real world data sets to implement and evaluate your clusters. This book will discuss about cluster improvement and visualization using Mahout APIs and also explore model-based clustering and topic modelling using Dirichlet process. Finally, you will learn how to build and deploy a model for production use.What you will learn Explore clustering algorithms and cluster evaluation techniques Learn different types of clustering and distance measuring techniques Perform clustering on your data using KMeans clustering Discover how canopy clustering is used as preprocess step for KMeans Use the Fuzzy KMeans algorithm in Apache Mahout Implement Streaming KMeans clustering in Mahout Learn Spectral KMeans clustering implementation of Mahout Who this book is for",
+  "price": 22,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "science",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c091b64363f69a3c29cbf"
+  },
+  "bookName": "Quicksilver - Tochter des Silbers. Gefangene der Schatten",
+  "coverImage": "https://books.google.com/books/content?id=ukQhEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "Sie hat die Macht über die Quicksilver-Portale. Doch er herrscht über ihr Herz. Und er könnte es in tausend Stücke reißen. Der neue Romantasy-Bestseller, der die Community weltweit begeistert! Berühre nie das Schwert. Öffne nie das Portal. Verliere nie dein Herz ... In ihrer dunkelsten Stunde, als sie dem Tod bereits ins Auge blickt, öffnet die junge Saeris unwissentlich ein Quicksilver-Portal – ein Tor zwischen den Welten. Als erster Mensch seit tausenden von Jahren gelingt ihr mithilfe eines Fae-Kriegers die Flucht nach Yvelia. Dabei gerät sie zwischen die Fronten eines jahrhundertealten Konflikts, der nicht nur die Fae, sondern auch die Menschen alles kosten könnte. Saeris hat viele Mythen und Legenden über das Land der Fae gehört – doch keine Überlieferung konnte der Schönheit des Winterpalastes gerecht werden. Oder sie auf den unwiderstehlichen Fae-Krieger vorbereiten, der ihr nicht nur das Leben gerettet hat, sondern ihr auch zeigt, wie sie ihre machtvolle Alchemistenkraft nutzen kann. Doch Fishers Loyalität gilt einzig und allein seinem Volk. Er wird ihre Magie nutzen, um das Land der Fae um jeden Preis zu schützen. Auch wenn es ihn Saeris‘ Herz kostet ... Der neue große Romantasy-Hit von US-Bestsellerautorin Callie Hart: unwiderstehliche enemies-to-lovers-Romance, rasiermesserscharfer Schlagabtausch, Action und knisternder Spice treiben den Puls in die Höhe und machen es unmöglich, dieses Buch zur Seite zu legen. Spice-Level: 2 von 5",
+  "price": 20,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "fiction",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c094564363f69a3c29cc5"
+  },
+  "bookName": "Belonging: the Civil War’S South We Never Knew",
+  "coverImage": "https://books.google.com/books/content?id=iAJmCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "G.A. Henry defended a slave in court, but years later he fought for the Confederacy. The question is why? Continuing the creative nonfiction narrative she began in her first book, All Bones Be White, Judith Shearer--whose family owned slaves--teams up with Derek Boyd Hankerson--some of whose family were slaves--to reveal Henrys motivations in the second part of an action-packed trilogy. In the book, youll learn why some blacks fought for the South during the Civil War, how DNA testing is helping uncover new information about the past, and the black experience in the Southern states leading up to our nations deadliest war. More importantly, youll find out what happened to Cassy, the Kentucky slave who was put on trial for allegedly killing a white woman. Henry did his best to save her life, but what happened would change the course of his life. Delve into an important story thats been forgotten for too long, and gain a clearer picture of what the South was like for blacks before and during the nations split with Belonging: The Civil Wars South We Never Knew.",
+  "price": 50,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "history",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c096464363f69a3c29ccb"
+  },
+  "bookName": "Paris",
+  "coverImage": "https://books.google.com/books/content?id=W-KmDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "Das hinreißende Portrait der »Hauptstadt Europas« Der Frankreichkenner und Paris-Liebhaber Thankmar von Münchhausen führt durch über 200 Jahre Geschichte der Stadt an der Seine: von Napoleons Selbstkrönung in Notre-Dame bis heute. Paris stand aber nicht nur stets im Zentrum großer politischer Umwälzungen. Es galt als Inbegriff der Lebensfreude, als »Hauptstadt des 19. Jahrhunderts«, war Gastgeber für sechs Weltausstellungen und Arbeitsfeld des Präfekten Haussmann. Paris ist die Stadt Victor Hugos, Baudelaires und der Impressionisten. Hier entwarf Coco Chanel Haute Couture für Frauen in aller Welt, hier schuf Picasso den Kubismus, und hier formulierte Sartre den Existenzialismus: Paris wirkte in die ganze Welt.",
+  "price": 55,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "history",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c097b64363f69a3c29cd1"
+  },
+  "bookName": "The German Problem Reconsidered:Germany and the World Order 1870 to the Present",
+  "coverImage": "https://books.google.com/books/content?id=RYA8AAAAIAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "In this provocative book, David Calleo surveys German history - not to present new material but to look afresh at the old. He argues that recent explanations for Germany's external conflicts have focused on flaws in the country's traditional political institutions and culture. These German-centred explanations are convenient Calloe notes, for they tend to exonerate others from their responsibilities in bringing about two world wars, namely the American and Russian hegemonies in Europe. As a result of this approach the big questions in German history are still answered with the ageing clichés of a generation ago despite the proliferation of German historical studies. Throughout Professor Calleo examines with some scepticism the concept of Germany's uniqueness and its consequences. In effect, his study stresses the continuing relevance of traditional issues among the Western states. This book, he asserts, should be regarded as a modest dissent from the prevailing view that history either began or ended in 1945.",
+  "price": 50,
+  "addedBy": {
+    "$oid": "67d5e1dc09b31e6bc063230b"
+  },
+  "bookType": "science",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c0af464363f69a3c29cef"
+  },
+  "bookName": "THINK STRAIGHT: Change Your Thoughts, Change Your Life",
+  "coverImage": "https://books.google.com/books/content?id=_sTgDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "I know something about you without knowing you. I bet you spend A LOT of time in your head. You know, thinking, worrying, stressing, freaking out -- call it whatever you want. I call it a preoccupied mind. And with what? 99% of your thoughts are useless. William James, once the leading psychologist in America, and one of the founders of the philosophical school of pragmatism, put it best: \"A great many people think they are thinking when they are merely rearranging their prejudices.\" Pragmatism believes that the mind is a tool. Your mind should work for you, not against you. People who don't master their mind, don't believe it's possible. They say: \"I can't help but thinking these things.\" Well, you can TAKE CONTROL of your mind with enough practice. I've done it. And in THINK STRAIGHT, I share exactly how. It's a quick read and you can use it to immediately to improve your thinking. You have the ability to decide what you think. Or, you can choose NOT to think. And that is one of the most important and most practical things you can learn in life. Before I learned that skill, I would spend hours and hours inside my head. Just think about how much you think. - \"I wonder what my boss thinks?\" - \"What happens if I screw up and lose my job?\" -\"What if my business never takes off?\" - \"Does she love me?\" - \"Why does my life suck?\" - \"What if I get cancer?\" - \"I can't finish anything. What's wrong with me? And the list goes on. THINK STRAIGHT reveals the recipe for taking control of your mind so you can improve your life, career, relationships, business. I wrote this little book in a way that you can read it more than once. And I hope that this book serves as an anchor to you--especially during trying times. The mind is the most powerful tool on earth. Change the way you think. And you'll change your life.",
+  "price": 100,
+  "addedBy": {
+    "$oid": "67d5e2e32ec2320408bf973e"
+  },
+  "bookType": "biography",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c0b2d64363f69a3c29cf5"
+  },
+  "bookName": "The Power of Positive Thinking",
+  "coverImage": "https://books.google.com/books/content?id=auBXAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+  "description": "This is a reprint of Norman Vincent Peale's classic self-help tract, read by millions in the last half century who were inspired by Peale's belief that faith in yourself makes good things happen to you. Copyright © Libri GmbH. All rights reserved.",
+  "price": 30,
+  "addedBy": {
+    "$oid": "67d5e2e32ec2320408bf973e"
+  },
+  "bookType": "biography",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c0b7b64363f69a3c29cfb"
+  },
+  "bookName": "Think Like a Monk",
+  "coverImage": "https://books.google.com/books/content?id=G2qxDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "Jay Shetty, social media superstar and host of the #1 podcast On Purpose, distills the timeless wisdom he learned as a monk into practical steps anyone can take every day to live a less anxious, more meaningful life. When you think like a monk, you’ll understand: -How to overcome negativity -How to stop overthinking -Why comparison kills love -How to use your fear -Why you can’t find happiness by looking for it -How to learn from everyone you meet -Why you are not your thoughts -How to find your purpose -Why kindness is crucial to success -And much more... Shetty grew up in a family where you could become one of three things—a doctor, a lawyer, or a failure. His family was convinced he had chosen option three: instead of attending his college graduation ceremony, he headed to India to become a monk, to meditate every day for four to eight hours, and devote his life to helping others. After three years, one of his teachers told him that he would have more impact on the world if he left the monk’s path to share his experience and wisdom with others. Heavily in debt, and with no recognizable skills on his résumé, he moved back home in north London with his parents. Shetty reconnected with old school friends—many working for some of the world’s largest corporations—who were experiencing tremendous stress, pressure, and unhappiness, and they invited Shetty to coach them on well-being, purpose, and mindfulness. Since then, Shetty has become one of the world’s most popular influencers. In 2017, he was named in the Forbes magazine 30-under-30 for being a game-changer in the world of media. In 2018, he had the #1 video on Facebook with over 360 million views. His social media following totals over 38 million, he has produced over 400 viral videos which have amassed more than 8 billion views, and his podcast, On Purpose, is consistently ranked the world’s #1 Health and Wellness podcast. In this inspiring, empowering book, Shetty draws on his time as a monk to show us how we can clear the roadblocks to our potential and power. Combining ancient wisdom and his own rich experiences in the ashram, Think Like a Monk reveals how to overcome negative thoughts and habits, and access the calm and purpose that lie within all of us. He transforms abstract lessons into advice and exercises we can all apply to reduce stress, improve relationships, and give the gifts we find in ourselves to the world. Shetty proves that everyone can—and should—think like a monk.",
+  "price": 200,
+  "addedBy": {
+    "$oid": "67d5e2e32ec2320408bf973e"
+  },
+  "bookType": "non-fiction",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4c0bf664363f69a3c29d01"
+  },
+  "bookName": "The Psychology of Money",
+  "coverImage": "https://books.google.com/books/content?id=TnrrDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "The Sunday Times Number One Bestseller. Over 10 million copies sold around the world. The original book from Morgan Housel, the New York Times and Sunday Times bestselling author of Same As Ever and The Art of Spending Money. As featured on the Dr Chatterjee podcast Feel Better, Live More and The Diary of a CEO podcast with Steven Bartlett. Doing well with money isn't necessarily about what you know. It's about how you behave. And behavior is hard to teach, even to really smart people. Money – investing, personal finance, and business decisions – is typically taught as a math-based field, where data and formulas tell us exactly what to do. But in the real world people don't make financial decisions on a spreadsheet. They make them at the dinner table, or in a meeting room, where personal history, your own unique view of the world, ego, pride, marketing, and odd incentives are scrambled together. In The Psychology of Money, award-winning author Morgan Housel shares 19 short stories exploring the strange ways people think about money and teaches you how to make better sense of one of life's most important topics.",
+  "price": 98,
+  "addedBy": {
+    "$oid": "67d5e2e32ec2320408bf973e"
+  },
+  "bookType": "non-fiction",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-06T19:55:44.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4cfa4aa722fd5e1b03d2ec"
+  },
+  "bookName": "Rich Dad Poor Dad - What the Rich Teach Their Kids About Money",
+  "coverImage": "https://books.google.com/books/content?id=kRqeDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "In Rich Dad Poor Dad, the #1 Personal Finance book of all time, Robert Kiyosaki shares the story of his two dad: his real father and his rich dad. One was educated and an employee all his life, the other's education was street smarts\" over traditional classroom education and he took the path of entrepreneurship?a road that led him to become one of the wealthiest men in Hawaii. Robert's poor dad struggled financially all his life. and these two dads had varying points of view of money and investing.Rich Dad Poor Dad will?? explode the myth that you need to earn a high income to become rich? challenge the belief that your house is an asset? show parents why they can't rely on the school system to teach their kids about money? define, once and for all, an asset and a liability? explain the difference between good debt and bad debt? teach you to see the world of money from different perspectives? discuss the shift in mindset that can put you on the road to financial freedom",
+  "price": 20,
+  "addedBy": {
+    "$oid": "67d5e2e32ec2320408bf973e"
+  },
+  "bookType": "non-fiction",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-07T13:07:47.920Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a52090c76a012a81fb11d57"
+  },
+  "bookName": "Rich Dad Poor Dad - What the Rich Teach Their Kids About Money",
+  "coverImage": "https://books.google.com/books/content?id=kRqeDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+  "description": "In Rich Dad Poor Dad, the #1 Personal Finance book of all time, Robert Kiyosaki shares the story of his two dad: his real father and his rich dad. One was educated and an employee all his life, the other's education was street smarts\" over traditional classroom education and he took the path of entrepreneurship?a road that led him to become one of the wealthiest men in Hawaii. Robert's poor dad struggled financially all his life. and these two dads had varying points of view of money and investing.Rich Dad Poor Dad will?? explode the myth that you need to earn a high income to become rich? challenge the belief that your house is an asset? show parents why they can't rely on the school system to teach their kids about money? define, once and for all, an asset and a liability? explain the difference between good debt and bad debt? teach you to see the world of money from different perspectives? discuss the shift in mindset that can put you on the road to financial freedom",
+  "price": 10,
+  "addedBy": {
+    "$oid": "6a52088d76a012a81fb11d3f"
+  },
+  "bookType": "non-fiction",
+  "available": true,
+  "updated_at": {
+    "$date": "2026-07-11T09:10:16.186Z"
+  },
+  "__v": 0
+}]
